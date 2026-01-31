@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-13T05:41:58.190505",
+  "service": "provider",
+  "endpoint": "/profile/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022/onboarding",
+  "method": "PATCH",
+  "request": {
+    "has_seen_verification_intro": true
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "onboarding_completed": true,
+      "onboarding_completed_at": "2026-01-11T20:51:00.146600",
+      "has_seen_verification_intro": true,
+      "has_seen_earnings_intro": false
+    },
+    "schema": "ProviderOnboardingStatusResponse"
+  }
+}

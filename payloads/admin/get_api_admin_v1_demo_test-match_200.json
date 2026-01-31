@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-01-11T06:19:50.915320",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/test-match",
+  "request": {
+    "params": {
+      "latitude": 38.8751,
+      "longitude": -94.6636,
+      "service_type": "doctor",
+      "limit": 5
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "search_location": {
+        "latitude": 38.8751,
+        "longitude": -94.6636
+      },
+      "center_cell": "8926566231bffff",
+      "service_type": "doctor",
+      "cells_searched": 19,
+      "providers_found": 3,
+      "match_time_ms": 4.63,
+      "providers": [
+        {
+          "keycloak_id": "9d838974-86a0-49f9-a263-ffac82345af0",
+          "h3_cell": "892656623c7ffff",
+          "location": {
+            "latitude": "38.878",
+            "longitude": "-94.664",
+            "h3_cell": "892656623c7ffff",
+            "service_type": "doctor"
+          }
+        },
+        {
+          "keycloak_id": "aa725ed9-a50f-431d-b1d2-fd2e58e5650f",
+          "h3_cell": "892656623c7ffff",
+          "location": {
+            "latitude": "38.878",
+            "longitude": "-94.664",
+            "h3_cell": "892656623c7ffff",
+            "service_type": "doctor"
+          }
+        },
+        {
+          "keycloak_id": "11379d77-d61a-438a-8050-55668468439b",
+          "h3_cell": "892656623c7ffff",
+          "location": {
+            "latitude": "38.878",
+            "longitude": "-94.664",
+            "h3_cell": "892656623c7ffff",
+            "service_type": "doctor"
+          }
+        }
+      ],
+      "cell_details": [
+        {
+          "cell": "8926566231bffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "892656623cfffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662357ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "8926566230bffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662303ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662313ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "892656623c7ffff",
+          "provider_count": 3
+        },
+        {
+          "cell": "892656623c3ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "892656623cbffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662353ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662343ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662347ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662373ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "8926566230fffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662307ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "89265662317ffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "8926566238fffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "8926566238bffff",
+          "provider_count": 0
+        },
+        {
+          "cell": "892656623d7ffff",
+          "provider_count": 0
+        }
+      ]
+    }
+  }
+}

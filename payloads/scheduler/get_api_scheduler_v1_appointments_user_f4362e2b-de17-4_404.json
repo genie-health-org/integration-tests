@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:19:41.342523",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/scheduler/v1/appointments/user/f4362e2b-de17-43fb-87f0-cc4044209892",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    }
+  }
+}

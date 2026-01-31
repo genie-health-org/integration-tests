@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-01-13T05:24:42.814962",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/review/v1/reviews",
+  "request": {
+    "params": null,
+    "body": {
+      "appointment_id": "8f84a590-bf8f-42d1-a3b9-404eac4e8d09",
+      "overall_rating": 5,
+      "punctuality_rating": 5,
+      "communication_rating": 5,
+      "quality_rating": 5,
+      "comment": "Contract test review"
+    }
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

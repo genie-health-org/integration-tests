@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:41:27.045299",
+  "service": "admin",
+  "endpoint": "/debug/health",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": {
+      "redis": true,
+      "keycloak": true,
+      "database": true
+    },
+    "schema": "DebugHealthStatus"
+  }
+}

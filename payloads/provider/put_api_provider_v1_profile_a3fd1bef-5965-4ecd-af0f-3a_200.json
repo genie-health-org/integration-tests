@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-01-13T05:41:57.387591",
+  "environment": "gcp",
+  "method": "PUT",
+  "path": "/api/provider/v1/profile/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+  "request": {
+    "params": null,
+    "body": {
+      "language": "en",
+      "display_name": "Test Provider",
+      "specialty": "General Medicine"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "language": "en",
+      "display_name": "Test Provider",
+      "email": null,
+      "phone": null,
+      "specialty": "General Medicine",
+      "bio": null,
+      "provider_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+      "onboarding_completed": true,
+      "onboarding_completed_at": "2026-01-11T20:51:00.146600",
+      "has_seen_verification_intro": true,
+      "has_seen_earnings_intro": false,
+      "created_at": "2026-01-11T18:55:40.239981",
+      "updated_at": "2026-01-13T04:55:54.182225"
+    }
+  }
+}

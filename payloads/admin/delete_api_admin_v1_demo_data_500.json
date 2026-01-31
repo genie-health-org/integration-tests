@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-11T05:43:39.841227",
+  "environment": "gcp",
+  "method": "DELETE",
+  "path": "/api/admin/v1/demo/data",
+  "request": {
+    "params": {
+      "scenario_id": "test_api"
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:24:44.204366",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/review/v1/reviews/602afba7-3c43-4584-b7dd-f2cbd0b6773c/response",
+  "request": {
+    "params": null,
+    "body": {
+      "response": "Thank you for your feedback! Contract test response."
+    }
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:41:56.114596",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/notification/v1/logs?limit=10&offset=0",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": []
+  }
+}

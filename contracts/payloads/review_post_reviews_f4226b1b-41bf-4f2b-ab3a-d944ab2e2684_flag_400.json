@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-01-13T05:37:35.648880",
+  "service": "review",
+  "endpoint": "/reviews/f4226b1b-41bf-4f2b-ab3a-d944ab2e2684/flag",
+  "method": "POST",
+  "request": {
+    "reason": "spam",
+    "details": "Contract test flag"
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "detail": "Review not found"
+    },
+    "schema": "ErrorResponse"
+  }
+}

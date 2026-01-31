@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-11T06:19:37.341923",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/providers/search",
+  "request": {
+    "params": {
+      "query": "doctor"
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": []
+  }
+}

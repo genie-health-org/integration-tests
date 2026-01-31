@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:15:51.179195",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/sub-rooms/362c864f-3f91-4860-998a-0a04fbd2a4dd",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    }
+  }
+}

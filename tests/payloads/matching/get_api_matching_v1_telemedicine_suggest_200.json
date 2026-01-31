@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-01-13T05:16:46.049254",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/telemedicine/suggest?symptoms=headache,fever&distance_km=50",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "suggested_type": "consumer_choice",
+      "distance_km": 50.0,
+      "distance_miles": 31.068550000000002,
+      "reason": "Provider is 31.1 miles away - choose your preferred appointment type",
+      "allow_override": true
+    }
+  }
+}

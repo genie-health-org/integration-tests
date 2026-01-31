@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-13T05:41:53.612838",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/telemedicine/config",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "video_suggest_distance_km": 80.0,
+      "video_suggest_distance_miles": 49.70968,
+      "in_person_suggest_distance_km": 1.0,
+      "in_person_suggest_distance_miles": 0.621371
+    }
+  }
+}

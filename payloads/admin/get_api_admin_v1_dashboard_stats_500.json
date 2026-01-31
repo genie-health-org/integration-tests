@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-11T05:43:41.096189",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/dashboard/stats",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": {
+      "detail": "Failed to fetch stats from Keycloak: Client error '401 Unauthorized' for url 'http://keycloak.genie-auth.svc.cluster.local:8080/realms/master/protocol/openid-connect/token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+    }
+  }
+}

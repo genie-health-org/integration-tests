@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:41:51.424682",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/provider/invitations",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    }
+  }
+}

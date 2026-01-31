@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-13T05:41:45.156506",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/consumer/v1/profile/f4362e2b-de17-43fb-87f0-cc4044209892/onboarding",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "onboarding_completed": true,
+      "onboarding_completed_at": "2026-01-13T04:23:42.718360",
+      "has_seen_loyalty_intro": true,
+      "has_seen_insurance_prompt": false
+    }
+  }
+}

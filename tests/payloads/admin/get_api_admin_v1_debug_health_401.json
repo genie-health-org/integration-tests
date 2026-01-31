@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-11T05:37:00.489088",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/health",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 401,
+    "body": {
+      "detail": "Not authenticated"
+    }
+  }
+}

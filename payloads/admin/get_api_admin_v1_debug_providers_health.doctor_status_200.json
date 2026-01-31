@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-01-11T06:19:36.882758",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/providers/health.doctor/status",
+  "request": {
+    "params": {
+      "test_lat": 38.8751,
+      "test_lng": -94.6636
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "keycloak_id": "health.doctor",
+      "keycloak_exists": true,
+      "keycloak_username": "health.doctor",
+      "keycloak_email": "doctor@genie.dev",
+      "keycloak_roles": [],
+      "keycloak_error": null,
+      "db_exists": false,
+      "db_id": null,
+      "db_name": null,
+      "db_business_name": null,
+      "db_location": null,
+      "db_service_types": [],
+      "db_is_available": false,
+      "db_error": null,
+      "h3_indexed": false,
+      "h3_cells": [],
+      "h3_expected_cell": null,
+      "h3_error": null,
+      "cache_profile": false,
+      "cache_pricing": false,
+      "cache_location": false,
+      "cache_location_type": null,
+      "is_online": false,
+      "online_error": null,
+      "can_be_matched": false,
+      "match_test_location": null,
+      "match_test_service_type": null,
+      "match_test_error": null
+    }
+  }
+}

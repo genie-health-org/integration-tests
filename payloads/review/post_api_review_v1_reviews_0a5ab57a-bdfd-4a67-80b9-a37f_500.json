@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-01-13T05:33:06.659199",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/review/v1/reviews/0a5ab57a-bdfd-4a67-80b9-a37f918f1460/flag",
+  "request": {
+    "params": null,
+    "body": {
+      "reason": "spam",
+      "details": "Contract test flag"
+    }
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

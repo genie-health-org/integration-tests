@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-01-11T05:43:38.987429",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/reverse-geocode",
+  "request": {
+    "params": {
+      "lat": 38.8751,
+      "lng": -94.6636
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 422,
+    "body": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "query",
+            "latitude"
+          ],
+          "msg": "Field required",
+          "input": null,
+          "url": "https://errors.pydantic.dev/2.12/v/missing"
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "query",
+            "longitude"
+          ],
+          "msg": "Field required",
+          "input": null,
+          "url": "https://errors.pydantic.dev/2.12/v/missing"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-01-11T06:19:49.323314",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/admin/v1/demo/providers/generate",
+  "request": {
+    "params": null,
+    "body": {
+      "location": {
+        "latitude": 38.8751,
+        "longitude": -94.6636
+      },
+      "service_types": [
+        "plumber",
+        "electrician"
+      ],
+      "count": 2,
+      "radius_km": 5.0,
+      "scenario_id": "test_api"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "providers_created": 2,
+      "consumers_created": 0,
+      "providers": [
+        {
+          "keycloak_id": "demo.test_api.plumber.1",
+          "username": "demo.test_api.plumber.1",
+          "email": "demo.test_api.plumber.1@genie.demo",
+          "name": "Ashley Taylor",
+          "business_name": "Taylor's Plumbing Services [DEMO]",
+          "service_types": [
+            "plumber",
+            "electrician"
+          ],
+          "latitude": 38.879604504504506,
+          "longitude": -94.6636,
+          "h3_cell": "892656623c7ffff"
+        },
+        {
+          "keycloak_id": "demo.test_api.electrician.2",
+          "username": "demo.test_api.electrician.2",
+          "email": "demo.test_api.electrician.2@genie.demo",
+          "name": "David Thomas",
+          "business_name": "Thomas's Electric Pro [DEMO]",
+          "service_types": [
+            "electrician"
+          ],
+          "latitude": 38.85683185211968,
+          "longitude": -94.64210381964986,
+          "h3_cell": "89265662e0bffff"
+        }
+      ],
+      "consumers": [],
+      "errors": []
+    }
+  }
+}

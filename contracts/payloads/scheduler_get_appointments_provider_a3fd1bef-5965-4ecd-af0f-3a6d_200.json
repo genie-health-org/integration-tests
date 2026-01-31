@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-01-13T05:42:05.278583",
+  "service": "scheduler",
+  "endpoint": "/appointments/provider/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": [
+      {
+        "id": "75c62c3c-ac74-478e-b3f8-c4e5f7112377",
+        "room_id": "becd37dc-0333-41c0-9aa0-ec67e5711178",
+        "customer_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "provider_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+        "service_type": "doctor",
+        "customer_name": "Sarah Johnson",
+        "status": "scheduled",
+        "scheduled_at": null,
+        "duration_minutes": 30,
+        "notes": null,
+        "created_at": "2026-01-13T01:10:05.004552Z",
+        "updated_at": null
+      },
+      {
+        "id": "f6c3aa0e-5284-429d-9925-b50a366c49a5",
+        "room_id": "aad34bf6-ecd6-4a63-8f53-6b09cd65fd4a",
+        "customer_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "provider_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+        "service_type": "doctor",
+        "customer_name": "Sarah Johnson",
+        "status": "scheduled",
+        "scheduled_at": null,
+        "duration_minutes": 30,
+        "notes": null,
+        "created_at": "2026-01-12T22:44:55.474560Z",
+        "updated_at": null
+      },
+      {
+        "id": "339be0e2-6e66-4f94-aca9-27e53437d78f",
+        "room_id": "5564d838-05ea-4155-a001-aa9f07761618",
+        "customer_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "provider_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+        "service_type": "doctor",
+        "customer_name": "Sarah Johnson",
+        "status": "scheduled",
+        "scheduled_at": null,
+        "duration_minutes": 30,
+        "notes": null,
+        "created_at": "2026-01-12T05:11:14.077673Z",
+        "updated_at": null
+      }
+    ],
+    "schema": "AppointmentRead[]"
+  }
+}

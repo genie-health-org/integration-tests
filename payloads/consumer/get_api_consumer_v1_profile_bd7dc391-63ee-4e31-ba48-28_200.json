@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-01-13T05:41:42.129503",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/consumer/v1/profile/bd7dc391-63ee-4e31-ba48-28fa65df55ea",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "language": "en",
+      "display_name": null,
+      "email": null,
+      "phone": null,
+      "user_id": "bd7dc391-63ee-4e31-ba48-28fa65df55ea",
+      "onboarding_completed": false,
+      "onboarding_completed_at": null,
+      "has_seen_loyalty_intro": false,
+      "has_seen_insurance_prompt": false,
+      "has_pets": false,
+      "pet_types": [],
+      "created_at": "2026-01-13T05:41:41.942764",
+      "updated_at": "2026-01-13T05:41:41.942767"
+    }
+  }
+}

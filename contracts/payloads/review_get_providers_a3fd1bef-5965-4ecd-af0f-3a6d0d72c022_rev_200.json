@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-13T05:42:00.833723",
+  "service": "review",
+  "endpoint": "/providers/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022/reviews",
+  "method": "GET",
+  "request": {
+    "limit": 10,
+    "offset": 0
+  },
+  "response": {
+    "status_code": 200,
+    "body": [],
+    "schema": "Review[]"
+  }
+}

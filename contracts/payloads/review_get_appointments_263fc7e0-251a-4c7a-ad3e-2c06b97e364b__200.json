@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-13T05:36:12.772120",
+  "service": "review",
+  "endpoint": "/appointments/263fc7e0-251a-4c7a-ad3e-2c06b97e364b/can-review",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": {
+      "can_review": true,
+      "reason": null
+    },
+    "schema": "CanReviewResponse"
+  }
+}

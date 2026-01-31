@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:36:04.137438",
+  "service": "matching",
+  "endpoint": "/sub-rooms/272cf1e2-8bec-471a-8777-ef81afdbdaa0",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    },
+    "schema": "SubRoom or ErrorResponse"
+  }
+}

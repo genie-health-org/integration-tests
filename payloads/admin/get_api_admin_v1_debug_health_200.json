@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-01-13T05:41:27.044376",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/health",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "redis": true,
+      "keycloak": true,
+      "database": true
+    }
+  }
+}

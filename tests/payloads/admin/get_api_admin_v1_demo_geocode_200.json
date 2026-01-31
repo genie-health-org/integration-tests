@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-01-13T05:11:23.987956",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/geocode?address=Overland Park, KS",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "latitude": 38.9742502,
+      "longitude": -94.6851702,
+      "display_name": "Overland Park, Johnson County, Kansas, United States",
+      "h3_cell": "89265671c83ffff",
+      "city": "Overland Park",
+      "state": "Kansas",
+      "country": "United States"
+    }
+  }
+}

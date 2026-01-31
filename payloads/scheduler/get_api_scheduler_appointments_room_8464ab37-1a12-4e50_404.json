@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:37:37.861026",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/scheduler/appointments/room/8464ab37-1a12-4e50-bd55-269d5f82fca4",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Appointment not found"
+    }
+  }
+}

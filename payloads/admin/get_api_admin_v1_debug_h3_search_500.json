@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-01-11T06:12:50.082828",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/h3/search",
+  "request": {
+    "params": {
+      "latitude": 38.8751,
+      "longitude": -94.6636,
+      "service_type": "doctor",
+      "radius_km": 10.0
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": {
+      "detail": "module 'h3' has no attribute 'latlng_to_cell'"
+    }
+  }
+}

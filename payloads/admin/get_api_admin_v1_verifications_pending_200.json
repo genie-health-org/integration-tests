@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:41:28.275468",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/verifications/pending",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-01-13T05:41:27.855464",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/providers/status",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": [
+      {
+        "keycloak_id": "health.doctor",
+        "name": "Dr. Health",
+        "overall_status": "ok",
+        "issues": []
+      },
+      {
+        "keycloak_id": "life.provider",
+        "name": "Life Pro",
+        "overall_status": "ok",
+        "issues": []
+      },
+      {
+        "keycloak_id": "health.patient",
+        "name": "Health Patient",
+        "overall_status": "ok",
+        "issues": []
+      },
+      {
+        "keycloak_id": "life.user",
+        "name": "Life User",
+        "overall_status": "ok",
+        "issues": []
+      }
+    ]
+  }
+}

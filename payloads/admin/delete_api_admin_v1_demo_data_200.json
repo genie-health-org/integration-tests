@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-11T06:19:50.526276",
+  "environment": "gcp",
+  "method": "DELETE",
+  "path": "/api/admin/v1/demo/data",
+  "request": {
+    "params": {
+      "scenario_id": "test_api"
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "deleted_providers": 2,
+      "deleted_consumers": 0
+    }
+  }
+}

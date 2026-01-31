@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-01-13T05:41:58.605973",
+  "service": "provider",
+  "endpoint": "/providers/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": {
+      "id": "afde211b-070d-4673-9764-0b4083eb9017",
+      "keycloak_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+      "name": "Provider",
+      "business_name": null,
+      "email": null,
+      "phone": "",
+      "is_available": false,
+      "is_verified": false,
+      "verification_level": "none",
+      "avg_rating": 0.0,
+      "total_ratings": 0,
+      "has_location": true
+    },
+    "schema": "ProviderResponse"
+  }
+}

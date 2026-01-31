@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-01-13T05:41:28.276735",
+  "service": "admin",
+  "endpoint": "/verifications/pending",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": [],
+    "schema": "Provider[]"
+  }
+}

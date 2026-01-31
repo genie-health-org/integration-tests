@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:42:01.802401",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/review/v1/users/f4362e2b-de17-43fb-87f0-cc4044209892/reviews?limit=10&offset=0",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": []
+  }
+}

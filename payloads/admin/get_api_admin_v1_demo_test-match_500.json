@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-11T06:12:55.309051",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/test-match",
+  "request": {
+    "params": {
+      "latitude": 38.8751,
+      "longitude": -94.6636,
+      "service_type": "doctor",
+      "limit": 5
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

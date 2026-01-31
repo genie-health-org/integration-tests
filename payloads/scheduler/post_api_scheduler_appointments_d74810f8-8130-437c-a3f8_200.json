@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-01-13T05:36:15.788392",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/scheduler/appointments/d74810f8-8130-437c-a3f8-a8bc3d49a67e/schedule",
+  "request": {
+    "params": null,
+    "body": {
+      "room_id": "d74810f8-8130-437c-a3f8-a8bc3d49a67e",
+      "scheduled_at": "2026-01-13T23:36:15.675303",
+      "duration_minutes": 30,
+      "notes": "Contract test appointment",
+      "provider_id": "e74974b2-9abe-4461-ae04-282d7faad055",
+      "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+      "service_type": "general_practitioner",
+      "customer_name": "Test Customer"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "success": true,
+      "message": "Appointment scheduled successfully",
+      "appointment_id": "a6bd9fcc-277e-4da0-8cc7-213223c0256e"
+    }
+  }
+}

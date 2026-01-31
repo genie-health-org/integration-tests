@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-01-13T05:41:26.368193",
+  "service": "admin",
+  "endpoint": "/dashboard/stats",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": {
+      "total_users": 6,
+      "total_consumers": 0,
+      "total_providers": 0,
+      "pending_verifications": 0,
+      "active_requests": 0
+    },
+    "schema": "DashboardStats"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-01-13T05:41:41.429075",
+  "service": "admin",
+  "endpoint": "/debug/h3/search",
+  "method": "GET",
+  "request": {
+    "latitude": 38.8751,
+    "longitude": -94.6636,
+    "service_type": "general_practitioner",
+    "radius_km": 15
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "search_location": {
+        "latitude": 38.8751,
+        "longitude": -94.6636,
+        "address": null
+      },
+      "h3_cell": "8926566231bffff",
+      "cells_searched": 22447,
+      "providers_found": []
+    },
+    "schema": "LocationSearchResult"
+  }
+}

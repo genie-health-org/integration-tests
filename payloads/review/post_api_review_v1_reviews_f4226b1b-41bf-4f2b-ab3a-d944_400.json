@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-13T05:37:35.647689",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/review/v1/reviews/f4226b1b-41bf-4f2b-ab3a-d944ab2e2684/flag",
+  "request": {
+    "params": null,
+    "body": {
+      "reason": "spam",
+      "details": "Contract test flag"
+    }
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "detail": "Review not found"
+    }
+  }
+}

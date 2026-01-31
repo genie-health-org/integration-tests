@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-13T05:41:56.115298",
+  "service": "notification",
+  "endpoint": "/logs",
+  "method": "GET",
+  "request": {
+    "limit": 10,
+    "offset": 0
+  },
+  "response": {
+    "status_code": 200,
+    "body": [],
+    "schema": "NotificationLog[]"
+  }
+}

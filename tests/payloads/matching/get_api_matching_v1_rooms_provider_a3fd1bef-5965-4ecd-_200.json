@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-01-13T05:16:44.413865",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/rooms/provider/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": [
+      {
+        "id": "becd37dc-0333-41c0-9aa0-ec67e5711178",
+        "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "customer_name": "Sarah Johnson",
+        "service_type": "doctor",
+        "status": "active",
+        "last_message": "\ud83d\udcc5 I'd like to schedule an appointment for Fri, Jan 23, 6:05 PM (30 min). Please confirm if this works for you.",
+        "last_message_at": "2026-01-13T01:10:42.051666+00:00",
+        "created_at": "2026-01-13T01:10:04.985129+00:00"
+      },
+      {
+        "id": "aad34bf6-ecd6-4a63-8f53-6b09cd65fd4a",
+        "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "customer_name": "Sarah Johnson",
+        "service_type": "doctor",
+        "status": "active",
+        "last_message": "\ud83d\udcc5 I'd like to schedule an appointment for Thu, Jan 22, 6:45 PM (30 min). Please confirm if this works for you.",
+        "last_message_at": "2026-01-12T22:45:26.155394+00:00",
+        "created_at": "2026-01-12T22:44:55.452613+00:00"
+      },
+      {
+        "id": "5564d838-05ea-4155-a001-aa9f07761618",
+        "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+        "customer_name": "Sarah Johnson",
+        "service_type": "doctor",
+        "status": "active",
+        "last_message": "hey",
+        "last_message_at": "2026-01-12T05:12:43.197686+00:00",
+        "created_at": "2026-01-12T05:11:14.060512+00:00"
+      }
+    ]
+  }
+}

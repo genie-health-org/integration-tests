@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:37:36.039794",
+  "service": "review",
+  "endpoint": "/reviews/94dbb10e-1de8-4176-bf56-b85b8ae30ca0/response",
+  "method": "POST",
+  "request": {
+    "response": "Thank you for your feedback! Contract test response."
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "detail": "Review not found"
+    },
+    "schema": "ErrorResponse"
+  }
+}

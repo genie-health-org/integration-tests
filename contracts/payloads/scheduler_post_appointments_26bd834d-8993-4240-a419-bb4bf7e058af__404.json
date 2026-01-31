@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-01-13T05:19:43.202795",
+  "service": "scheduler",
+  "endpoint": "/appointments/26bd834d-8993-4240-a419-bb4bf7e058af/schedule",
+  "method": "POST",
+  "request": {
+    "room_id": "26bd834d-8993-4240-a419-bb4bf7e058af",
+    "scheduled_at": "2026-01-13T23:19:43.069149",
+    "duration_minutes": 30,
+    "notes": "Contract test appointment",
+    "provider_id": "44b2b386-55df-4503-a4e4-a9034e04283f",
+    "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+    "service_type": "general_practitioner",
+    "customer_name": "Test Customer"
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    },
+    "schema": "BookingInviteResponse or ErrorResponse"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-13T05:41:46.414396",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/consumer/v1/health",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    }
+  }
+}

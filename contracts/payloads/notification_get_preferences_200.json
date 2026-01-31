@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-13T05:41:55.314666",
+  "service": "notification",
+  "endpoint": "/preferences",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 200,
+    "body": {
+      "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+      "push_enabled": true,
+      "email_enabled": true,
+      "sms_enabled": false,
+      "quiet_hours_start": null,
+      "quiet_hours_end": null
+    },
+    "schema": "NotificationPreferences"
+  }
+}

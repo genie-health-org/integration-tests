@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-11T06:12:50.636654",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/debug/h3/cell/8926a4ac7ffffff",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": {
+      "detail": "module 'h3' has no attribute 'is_valid_cell'"
+    }
+  }
+}

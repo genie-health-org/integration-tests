@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-01-13T05:16:46.920655",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/health",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "status": "healthy",
+      "timestamp": "2026-01-13T05:16:46.753943+00:00",
+      "version": "0.1.0",
+      "checks": {
+        "database": "healthy"
+      }
+    }
+  }
+}

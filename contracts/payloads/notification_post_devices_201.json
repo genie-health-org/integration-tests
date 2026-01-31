@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-13T05:41:54.478013",
+  "service": "notification",
+  "endpoint": "/devices",
+  "method": "POST",
+  "request": {
+    "token": "test_fcm_token_for_contract_test",
+    "platform": "android",
+    "app_type": "consumer",
+    "ecosystem": "health"
+  },
+  "response": {
+    "status_code": 201,
+    "body": {
+      "id": "b5b905d0-b9ed-4da7-b993-0732b43f8f87",
+      "user_id": "f4362e2b-de17-43fb-87f0-cc4044209892",
+      "platform": "android",
+      "app_type": "consumer",
+      "ecosystem": "health",
+      "is_active": true
+    },
+    "schema": "DeviceTokenResponse"
+  }
+}

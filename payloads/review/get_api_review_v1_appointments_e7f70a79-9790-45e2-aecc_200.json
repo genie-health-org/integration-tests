@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-01-13T05:35:19.006630",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/review/v1/appointments/e7f70a79-9790-45e2-aecc-2c15039ee90a/can-review",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "can_review": true,
+      "reason": null
+    }
+  }
+}

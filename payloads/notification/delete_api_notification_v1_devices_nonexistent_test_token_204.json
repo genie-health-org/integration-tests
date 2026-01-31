@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:41:54.888696",
+  "environment": "gcp",
+  "method": "DELETE",
+  "path": "/api/notification/v1/devices/nonexistent_test_token_12345",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 204,
+    "body": null
+  }
+}

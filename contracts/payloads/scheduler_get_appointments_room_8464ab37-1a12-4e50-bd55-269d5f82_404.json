@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:37:37.861952",
+  "service": "scheduler",
+  "endpoint": "/appointments/room/8464ab37-1a12-4e50-bd55-269d5f82fca4",
+  "method": "GET",
+  "request": null,
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Appointment not found"
+    },
+    "schema": "ErrorResponse"
+  }
+}

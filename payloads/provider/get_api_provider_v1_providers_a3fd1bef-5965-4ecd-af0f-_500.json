@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T04:55:54.806879",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/provider/v1/providers/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

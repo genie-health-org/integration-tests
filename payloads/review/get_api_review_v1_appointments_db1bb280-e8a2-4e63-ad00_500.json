@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-13T05:33:05.619369",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/review/v1/appointments/db1bb280-e8a2-4e63-ad00-10768dcd2612/can-review",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": "Internal Server Error"
+  }
+}

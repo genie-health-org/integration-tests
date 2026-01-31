@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-11T06:19:45.198293",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/data",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "total_providers": 0,
+      "total_consumers": 0,
+      "providers": [],
+      "consumers": []
+    }
+  }
+}

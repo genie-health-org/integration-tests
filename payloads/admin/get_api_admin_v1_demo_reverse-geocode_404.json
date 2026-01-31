@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-11T06:12:54.001696",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/reverse-geocode",
+  "request": {
+    "params": {
+      "latitude": 38.8751,
+      "longitude": -94.6636
+    },
+    "body": null
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Location not found"
+    }
+  }
+}

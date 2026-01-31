@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-01-13T05:41:50.518013",
+  "environment": "gcp",
+  "method": "POST",
+  "path": "/api/matching/v1/request-rooms",
+  "request": {
+    "params": null,
+    "body": {
+      "service_type": "general_practitioner",
+      "service_category_id": "health",
+      "description": "Test request for contract validation",
+      "urgency": "normal",
+      "location": {
+        "latitude": 38.8751,
+        "longitude": -94.6636,
+        "address": "Overland Park, KS"
+      },
+      "max_providers": 3
+    }
+  },
+  "response": {
+    "status_code": 404,
+    "body": {
+      "detail": "Not Found"
+    }
+  }
+}

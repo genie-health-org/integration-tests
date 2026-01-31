@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-01-13T05:15:51.588676",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/matching/v1/telemedicine/suggest?symptoms=headache,fever",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 422,
+    "body": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "query",
+            "distance_km"
+          ],
+          "msg": "Field required",
+          "input": null
+        }
+      ]
+    }
+  }
+}

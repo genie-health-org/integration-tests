@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-01-13T05:11:23.575948",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/admin/v1/demo/scenarios",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": [
+      {
+        "id": "nyc-medical",
+        "name": "NYC Medical Demo",
+        "description": "10 healthcare providers in Manhattan for medical matching demo",
+        "location": {
+          "latitude": 40.7128,
+          "longitude": -74.006,
+          "city": "New York, NY"
+        },
+        "provider_count": 10,
+        "service_types": [
+          "doctor",
+          "dentist",
+          "cardiologist",
+          "dermatologist",
+          "pediatrics",
+          "psychiatrist",
+          "physical_therapist"
+        ],
+        "consumer_count": 3
+      },
+      {
+        "id": "la-home",
+        "name": "LA Home Services Demo",
+        "description": "10 home service providers in Los Angeles for service matching demo",
+        "location": {
+          "latitude": 34.0522,
+          "longitude": -118.2437,
+          "city": "Los Angeles, CA"
+        },
+        "provider_count": 10,
+        "service_types": [
+          "plumber",
+          "electrician",
+          "hvac",
+          "handyman",
+          "house_cleaner",
+          "landscaper",
+          "locksmith"
+        ],
+        "consumer_count": 3
+      },
+      {
+        "id": "chicago-mixed",
+        "name": "Chicago Mixed Demo",
+        "description": "Mix of medical and home service providers in Chicago",
+        "location": {
+          "latitude": 41.8781,
+          "longitude": -87.6298,
+          "city": "Chicago, IL"
+        },
+        "provider_count": 10,
+        "service_types": [
+          "doctor",
+          "dentist",
+          "plumber",
+          "electrician",
+          "hvac"
+        ],
+        "consumer_count": 5
+      },
+      {
+        "id": "overland-park",
+        "name": "Your Location Demo",
+        "description": "Test providers in Overland Park, KS (66223)",
+        "location": {
+          "latitude": 38.8637,
+          "longitude": -94.6693,
+          "city": "Overland Park, KS"
+        },
+        "provider_count": 5,
+        "service_types": [
+          "doctor",
+          "dentist",
+          "plumber",
+          "electrician",
+          "general"
+        ],
+        "consumer_count": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-01-13T05:41:59.940354",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/provider/v1/providers/a3fd1bef-5965-4ecd-af0f-3a6d0d72c022/location",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "provider_id": "a3fd1bef-5965-4ecd-af0f-3a6d0d72c022",
+      "latitude": 38.8751,
+      "longitude": -94.6636,
+      "address": "Overland Park, KS",
+      "service_radius_km": 15.0
+    }
+  }
+}

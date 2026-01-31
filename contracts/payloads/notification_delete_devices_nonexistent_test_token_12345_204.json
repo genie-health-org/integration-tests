@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-01-13T05:41:54.889229",
+  "service": "notification",
+  "endpoint": "/devices/nonexistent_test_token_12345",
+  "method": "DELETE",
+  "request": null,
+  "response": {
+    "status_code": 204,
+    "body": null,
+    "schema": "NoContent or ErrorResponse"
+  }
+}

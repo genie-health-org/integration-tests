@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-01-13T04:54:22.443975",
+  "environment": "gcp",
+  "method": "GET",
+  "path": "/api/consumer/v1/profile/some-user-id",
+  "request": {
+    "params": null,
+    "body": null
+  },
+  "response": {
+    "status_code": 422,
+    "body": {
+      "detail": [
+        {
+          "type": "uuid_parsing",
+          "loc": [
+            "path",
+            "user_id"
+          ],
+          "msg": "Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `s` at 1",
+          "input": "some-user-id",
+          "ctx": {
+            "error": "invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `s` at 1"
+          }
+        }
+      ]
+    }
+  }
+}
